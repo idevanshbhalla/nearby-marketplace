@@ -39,3 +39,5 @@ Open http://localhost:8000.
 | Photon | Name search, and backup for both of the above | Light use |
 
 Map data © OpenStreetMap contributors, available under the [ODbL](https://www.openstreetmap.org/copyright).
+
+Font: [Onest](https://fonts.google.com/specimen/Onest), SIL Open Font License 1.1.

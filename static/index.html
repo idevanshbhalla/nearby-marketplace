@@ -1,15 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nearby</title><link rel="icon" href="data:,">
+<title>Nearby</title><meta name="description" content="Say what you need and see real businesses around you."><meta name="theme-color" content="#0c3a30">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 42'%3E%3Cpath fill='%230b6b57' d='M17 42C7 30 0 24 0 16a17 17 0 0 1 34 0c0 8-7 14-17 26z'/%3E%3Ccircle cx='17' cy='16' r='6' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="/static/style.css"></head><body>
-<header class="bar"><div class="inner">
-  <div class="top"><h1>Nearby</h1></div>
-  <form id="placeForm"><input id="place" aria-label="Location" placeholder="City, area or address" maxlength="120" autocomplete="off"><button>Set location</button><button type="button" id="locate">Use my location</button></form>
-  <form id="searchForm"><input id="q" aria-label="What do you need?" placeholder="Try “I have a toothache”" maxlength="200" autocomplete="off"><button class="main">Search</button></form>
-  <div class="chips" id="chips"></div>
-</div></header>
-<main class="inner split">
-  <section><div id="status" role="status" aria-live="polite"></div><div class="list" id="list"></div></section>
+<main class="app">
+  <header class="search">
+    <div class="top">
+      <h1><svg viewBox="0 0 34 42" aria-hidden="true"><path fill="#a9ecc9" d="M17 42C7 30 0 24 0 16a17 17 0 0 1 34 0c0 8-7 14-17 26z"/><circle cx="17" cy="16" r="6" fill="#0c3a30"/></svg>Nearby</h1>
+      <button type="button" id="locate">Use my location</button>
+    </div>
+    <form id="placeForm"><input id="place" aria-label="Location" placeholder="City, area or address" maxlength="120" autocomplete="off"><button>Set location</button></form>
+    <form id="searchForm"><input id="q" aria-label="What do you need?" placeholder="Try “I have a toothache”" maxlength="200" autocomplete="off"><button>Search</button></form>
+    <div class="chips" id="chips"></div>
+  </header>
+  <section class="results" aria-label="Results"><div id="status" role="status" aria-live="polite"></div><div class="list" id="list"></div></section>
   <div class="mapbox"><div id="map"></div><button id="here" hidden>Search this area</button></div>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
